@@ -1,0 +1,10 @@
+# Python / PyTorch artifacts
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Datasets and checkpoints (re-downloadable / reproducible)
+data/
+runs/
+cifar_net.pt
