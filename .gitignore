@@ -8,3 +8,6 @@ __pycache__/
 data/
 runs/
 cifar_net.pt
+
+# Local submission package (uploaded to QQ, not part of the repo)
+submission/

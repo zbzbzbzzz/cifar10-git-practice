@@ -1,7 +1,10 @@
 # cifar10-git-practice
 
-本练习使用 PyTorch Tutorials 的 Training a Classifier 笔记本
-机器241 唐智博 32407700075
+本练习使用 PyTorch Tutorials 的 Training a Classifier 笔记本。
+
+- 班级：机器241
+- 姓名：唐智博
+- 学号：32407700075
 
 ## 改进结果
 
